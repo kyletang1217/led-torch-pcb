@@ -6,7 +6,9 @@ I started from a beginner KiCad tutorial made for KiCad 8 and followed it in KiC
 
 **Status:** design only. The board has not been built or tested yet.
 
-![PCB layout](images/pcb.png)
+![3D render of the board](images/3d-render.png)
+
+*The switch (SW1) has no 3D model in this render, so only its pads are shown.*
 
 ## How it works
 
@@ -34,6 +36,8 @@ I = (3 V − 2 V) / 220 Ω ≈ 4.5 mA
 This stays under the switch's 10 mA rating.
 
 ## PCB layout
+
+![PCB layout](images/pcb.png)
 
 - All tracks are on the front copper layer
 - Custom rounded board outline with a hole beside the LED
